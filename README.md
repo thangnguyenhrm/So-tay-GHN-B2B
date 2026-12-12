@@ -1,1 +1,1 @@
-# S-tay-GHN-B2B
+# So-tay-GHN-B2B
